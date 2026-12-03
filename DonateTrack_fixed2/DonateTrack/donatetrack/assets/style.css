@@ -1,0 +1,4 @@
+.table thead th { white-space: nowrap; }
+.card-stat .display-6 { font-weight: 600; }
+a.sort { text-decoration: none; color: inherit; }
+.navbar .nav-link { white-space: nowrap; font-size: .9rem; padding-left: .35rem !important; padding-right: .35rem !important; }
